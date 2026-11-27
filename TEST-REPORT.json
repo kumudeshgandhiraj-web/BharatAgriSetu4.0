@@ -1,0 +1,18 @@
+{
+ "version": "v34",
+ "tested_in_headless_chromium": [
+  "login gate",
+  "signup/login/logout",
+  "all pages no console errors",
+  "tools calculators",
+  "ledger category chart",
+  "Hindi switch",
+  "voice button present"
+ ],
+ "not_tested": [
+  "real microphone",
+  "phones",
+  "offline install",
+  "native-speaker review"
+ ]
+}
